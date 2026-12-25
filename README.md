@@ -9,3 +9,4 @@ Task for Copilot: publish index.html with GitHub Pages.
 5. Custom domain (only after it is bought): www.reeyanshahofficial.com, then enforce HTTPS.
 
 Note: the 10-tap login is not real security; its password is visible in the code.
+
