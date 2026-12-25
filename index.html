@@ -6,7 +6,7 @@
 </style>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Reeyan Shah | Future Project of AISA</title>
+<title>Reeyan Shah | Future Project of Asia</title>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -53,20 +53,49 @@ section{min-height:0;padding:96px 8vw}#home{min-height:100svh}#work h3,#school h
 details{border:1px solid #2a2a2a;padding:12px;margin:8px 0}summary{cursor:pointer}dialog p{margin-bottom:14px}
 @media(max-width:760px){nav{letter-spacing:.08em}}
 </style>
+<style>#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}html{background:#000}body{background:transparent}section:nth-of-type(even){background:#0a0a0a99}footer{background:transparent}</style>
+<style>
+header .btn.send{font-size:.5rem;letter-spacing:.06em;line-height:1.4;padding:1px 4px;white-space:nowrap}
+#intro-r{position:fixed;inset:0;z-index:99;display:grid;place-items:center;background:#000;pointer-events:none;animation:gone .7s 1.8s forwards}
+#intro-r span{font:700 min(52vw,260px)/1 'Space Grotesk',system-ui,sans-serif;color:#fff;animation:rfade 1.8s ease both}
+@keyframes rfade{0%{opacity:0;transform:scale(.7)}35%{opacity:1;transform:scale(1);text-shadow:0 0 40px #fff}100%{opacity:0;transform:scale(1.25)}}
+@keyframes gone{to{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:reduce){#intro-r{display:none}}
+</style>
+<style>header .btn.send{border:0;padding:6px 0;background:none;box-shadow:none;font-size:.62rem;font-weight:700;letter-spacing:.06em;color:#fff}header .btn.send:hover{background:none;color:#888;transform:none}</style>
+<style>.right p{margin-left:auto}</style>
+<style>header{align-items:center}header .logo,header .btn.send{font-size:.55rem!important;line-height:1;letter-spacing:.06em!important;padding:6px 0;margin:0}header nav{gap:24px}@media(max-width:760px){header nav{gap:0;justify-content:space-between}header nav a{padding:0;margin:0}}@media(min-width:761px){header .logo,header .btn.send{font-size:.72rem!important}}</style>
+<style>#goals h3,#goals h2{letter-spacing:0}#goals>h2{font-size:clamp(2.6rem,9vw,6.5rem)}#goals .fade h2{font-size:clamp(1.5rem,4vw,2.4rem)}#goals .fade{border-top:1px solid #2a2a2a;padding-top:24px}</style>
+<style>.launch{font-weight:700;margin-bottom:10px!important}.load{width:min(320px,100%);height:4px;background:#333;overflow:hidden;margin-bottom:28px}.right .load{margin-left:auto}
+.load::after{content:"";display:block;width:40%;height:100%;background:linear-gradient(90deg,#8b6cff,#4fd8ff);animation:load 1.6s ease-in-out infinite}
+@keyframes load{from{transform:translateX(-100%)}to{transform:translateX(250%)}}
+@media(prefers-reduced-motion:reduce){.load::after{animation:none}}</style>
+<style>section[hidden]{display:none!important}</style>
 </head>
 <body id="artifacts-component-root-html">
-<header id="top" class="on"><a class="logo" href="#home">Reeyan Shah</a><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#work">Work</a><a href="#school">School</a><a href="#gallery">Gallery</a></nav><a class="btn" href="#contact">Reach out</a></header>
+<div id="intro-r" aria-hidden="true"><span>R</span></div>
+<header id="top" class="on"><a class="logo" href="#home" style="letter-spacing:.06em;font-size:.62rem">reeyanshahofficial.com</a><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#work">Work</a><a href="#school">School</a><a href="#gallery">Gallery</a></nav><a class="btn send" href="#contact">Send message</a></header>
 <main>
-<section id="home"><h1 id="slogan">Future Project of AISA</h1><p class="muted" style="margin-top:28px" id="intro">Reeyan Shah is an artist, songwriter, artist manager and developer from Nepal.</p><a class="btn" href="#projects">Explore work</a></section>
-<section id="about"><div><h2>About</h2><p id="bio">Reeyan is making a future project which needs to be in AISA.</p></div></section>
-<div id="projects"><section><div class="fade"><span class="label">01</span><h2>Mini Mart</h2><p>Made for everyone to earn, create job opportunities and make shopping as easy as possible.</p><button class="btn" type="button">View details →</button></div></section><section class="right"><div class="fade"><span class="label">02</span><h2>Coming soon</h2><p>A new project is on the way.</p><button class="btn" type="button">View details →</button></div></section></div>
-<section id="work"><h2>Work</h2><div class="fade" style="width: 100%;"><h2>JOJO RAKA</h2><p class="label">2026 - present</p><p>Artist Manager</p></div><div class="fade" style="width: 100%;"><h2>Bikki Gurung &amp; The Band</h2><p class="label">2017 - 2026</p><p>Manager</p></div><div class="fade" style="width: 100%;"><h2>CYREXX</h2><p class="label">2019 - Present</p><p>Manager</p></div></section><section id="school"><h2>School</h2><div class="fade" style="width: 100%;"><h2>Tribhuvan University (TU)</h2><p>BBS, third year. Currently studying.</p></div><div class="fade" style="width: 100%;"><h2>Deepshika Higher Secondary Boarding School</h2><p>Studied up to Class 9.</p></div><div class="fade" style="width: 100%;"><h2>SEE</h2><p>Completed at a different school.</p></div><div class="fade" style="width: 100%;"><h2>VN School and College</h2><p>High school. Renamed Asian World College as of 2027.</p></div></section><section id="gallery" hidden=""><h2>Gallery</h2><p class="muted">Photos coming soon.</p></section>
+<section id="home"><h1 id="slogan">Future Project of Asia</h1><p class="muted" style="margin-top:28px" id="intro">Reeyan Shah is an artist, songwriter, artist manager and developer from Nepal.</p><a class="btn" href="#projects">Explore work</a></section>
+<section id="about"><div><h2 id="abouthead">About</h2><p id="bio">Reeyan is building a future project for Asia.</p></div></section>
+<section id="goals"></section><div id="projects"><section><div class="fade"><span class="label">01</span><h2>Mini Mart</h2><p>An app that helps people earn, creates job opportunities and makes shopping easier.</p><button class="btn" type="button">View details →</button></div></section><section class="right"><div class="fade"><span class="label">02</span><h2>Coming soon</h2><p>A new project is on the way.</p><button class="btn" type="button">View details →</button></div></section></div>
+<section id="work"><h2>Work</h2><div class="fade" style="width: 100%;"><h2>JOJO RAKA</h2><p class="label">2026 - present</p><p>Artist Manager</p></div><div class="fade" style="width: 100%;"><h2>Bikki Gurung &amp; The Band</h2><p class="label">2017 - 2026</p><p>Manager</p></div><div class="fade" style="width: 100%;"><h2>CYREXX</h2><p class="label">2019 - present</p><p>Manager</p></div></section><section id="school"><h2>School</h2><div class="fade" style="width: 100%;"><h2>Tribhuvan University (TU)</h2><p>BBS, third year. Currently studying.</p></div><div class="fade" style="width: 100%;"><h2>Deepshika Higher Secondary Boarding School</h2><p>Studied up to Class 9.</p></div><div class="fade" style="width: 100%;"><h2>SEE</h2><p>Completed at a different school.</p></div><div class="fade" style="width: 100%;"><h2>VN School and College</h2><p>High school. Renamed Asian World College as of 2027.</p></div></section><section id="gallery" hidden=""><h2>Gallery</h2><p class="muted">Photos coming soon.</p></section>
 </main>
-<footer id="contact"><h2>Let’s work<br>together</h2><p class="muted">Bookings, artist management, apps and partnerships.</p><div class="links"><a class="btn" href="mailto:reeyanshahofficial@gmail.com" style="text-transform:none">reeyanshahofficial@gmail.com</a><a class="btn" href="https://instagram.com/reeyanshahofficial" target="_blank" rel="noopener">Instagram</a><a class="btn" href="https://www.reeyanshahofficial.com">reeyanshahofficial.com</a></div><p class="label"><button id="copy">© reeyanshahofficial</button></p></footer>
+<footer id="contact"><h2 id="contacttitle">Send me a message</h2><p class="muted" id="contactnote">Say hello, ask a question or share an idea.</p><form id="mf" style="width:100%;max-width:520px;margin-top:24px">
+<label>Your name<input name="name" required></label>
+<label>Your email<input name="email" type="email" required></label>
+<label>Message<textarea name="message" rows="4" required></textarea></label>
+<input name="_honey" tabindex="-1" autocomplete="off" style="display:none">
+<input type="hidden" name="_subject" value="New message from your website">
+<button class="btn">Send message</button><p id="ms" role="status"></p></form>
+<div class="links"><a class="btn" id="ig" href="https://instagram.com/reeyanshahofficial" target="_blank" rel="noopener">Instagram</a></div><p class="label"><button id="copy">© reeyanshahofficial</button></p></footer>
 <dialog id="pop"><div id="popbody"></div><form method="dialog"><button class="btn">Close</button></form></dialog>
-<dialog id="login"><form id="lf"><h3>Log in</h3><label>Username<input id="u" autocapitalize="none" required=""></label><label>Password<input id="pw" type="password" required=""></label><p id="err" role="alert">Wrong username or password.</p><button class="btn">Log in</button><button class="btn" type="button" id="x">Cancel</button></form></dialog>
-<dialog id="ed"><h3>Dashboard</h3><div id="fields"></div><button class="btn" id="save">Save and download</button><button class="btn" id="close">Close without saving</button></dialog>
-<script type="application/json" id="data">{"text":{"slogan":"Future Project of AISA","intro":"Reeyan Shah is an artist, songwriter, artist manager and developer from Nepal.","bio":"Reeyan is making a future project which needs to be in AISA."},"projects":[{"title":"Mini Mart","desc":"Made for everyone to earn, create job opportunities and make shopping as easy as possible.","ios":"","android":""},{"title":"Coming soon","desc":"A new project is on the way."}],"work":[{"title":"JOJO RAKA","desc":"Artist Manager","year":"2026 - present"},{"title":"Bikki Gurung & The Band","desc":"Manager","year":"2017 - 2026"},{"title":"CYREXX","desc":"Manager","year":"2019 - Present"}],"school":[{"title":"Tribhuvan University (TU)","desc":"BBS, third year. Currently studying."},{"title":"Deepshika Higher Secondary Boarding School","desc":"Studied up to Class 9."},{"title":"SEE","desc":"Completed at a different school."},{"title":"VN School and College","desc":"High school. Renamed Asian World College as of 2027."}],"gallery":[]}</script>
+<dialog id="login"><form id="lf"><h3>Log in</h3><label>Email<input id="u" type="email" autocomplete="username" required></label><label>Password<input id="pw" type="password" required=""></label><p id="err" role="alert"></p><button class="btn">Log in</button><button class="btn" type="button" id="x">Cancel</button></form></dialog>
+<dialog id="ed"><h3>Dashboard</h3><div id="fields"></div><p id="msg" role="status"></p><button class="btn" id="save">Save and publish</button><button class="btn" id="close">Close without saving</button></dialog>
+<script type="application/json" id="data">{"text": {"contacttitle": "Send me a message", "contactnote": "Say hello, ask a question or share an idea.", "slogan": "Future Project of Asia", "intro": "Reeyan Shah is an artist, songwriter, artist manager and developer from Nepal.", "bio": "Reeyan is building a future project for Asia.", "abouthead": "About", "goalshead": "Goals & Vision", "workhead": "Work", "schoolhead": "School", "galleryhead": "Gallery"}, "projects": [{"title": "Mini Mart", "desc": "", "ios": "", "android": "", "launch": "Powerful Mini Mart loading… Launching 2027–2028"}, {"title": "Coming soon", "desc": "A new project is on the way."}], "work": [{"title": "JOJO RAKA", "desc": "Artist Manager", "year": "2026 - present"}, {"title": "Bikki Gurung & The Band", "desc": "Manager", "year": "2017 - 2026"}, {"title": "CYREXX", "desc": "Manager", "year": "2019 - present"}], "school": [{"title": "Tribhuvan University (TU)", "desc": "BBS, third year. Currently studying.", "hide": true}, {"title": "Deepshika Higher Secondary Boarding School", "desc": "Studied up to Class 9.", "hide": true}, {"title": "SEE", "desc": "Completed at a different school.", "hide": true}, {"title": "VN School and College", "desc": "High school. Renamed Asian World College as of 2027.", "hide": true}], "gallery": [], "goals": [{"title": "My vision", "desc": "To build a future project for Asia.", "off": true}, {"title": "My goal", "desc": "To create job opportunities.", "off": true}, {"title": "Mini Mart vision", "desc": "An app that helps people earn, creates job opportunities and makes shopping easier.", "off": true}]}</script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script>
 document.documentElement.classList.add('js');
 const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e};
@@ -74,13 +103,14 @@ let last,d=JSON.parse($('data').textContent),w,n=0,t;
 const h=$('top'),f=()=>h.classList.toggle('on',scrollY>30);addEventListener('scroll',f,{passive:true});f();
 const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');o.unobserve(e.target)}}),{threshold:.1});
 const photos=a=>{const g=el('div','','photos');for(const s of a||[]){const i=el('img');i.src=s;i.alt='';g.append(i)}return g};
-function block(x){const b=el('div','','fade');b.append(el('h2',x.title));if(x.year)b.append(el('p',x.year,'label'));b.append(el('p',x.desc));if(x.photos?.length)b.append(photos(x.photos));return b}
+function block(x){const b=el('div','','fade');b.append(el('h2',x.title));if(x.year)b.append(el('p',x.year,'label'));if(x.desc&&!x.hide)b.append(el('p',x.desc));if(x.photos?.length)b.append(photos(x.photos));return b}
 function draw(){
-for(const k in d.text)$(k).textContent=d.text[k];
-$('projects').replaceChildren(...d.projects.map((x,i)=>{const s=el('section','',i%2?'right':''),v=el('div','','fade');v.append(el('span',String(i+1).padStart(2,'0'),'label'),el('h2',x.title),el('p',x.desc));btn(v,'View details →',()=>pop(x));s.append(v);return s}));
-for(const [k,name] of [['work','Work'],['school','School'],['gallery','Gallery']]){const s=$(k);s.hidden=!d[k].length&&k!='gallery';s.replaceChildren(el('h2',name),...[...d[k]].sort(byDate).map((x,i)=>{const b=block(x);if(k=='gallery')b.prepend(el('span',String(i+1).padStart(2,'0'),'label'));b.style.width='100%';return b}));if(!d[k].length)s.append(el('p','Photos coming soon.','muted'))}
+for(const k in d.text){const e=$(k);if(e)e.textContent=d.text[k]}
+if(/^https:\/\//.test(d.instagram||''))$('ig').href=d.instagram;
+$('projects').replaceChildren(...d.projects.map((x,i)=>{const s=el('section','',i%2?'right':''),v=el('div','','fade');v.append(el('span',String(i+1).padStart(2,'0'),'label'),el('h2',x.title),el('p',x.hide?'':x.desc));if(x.launch){v.append(el('p',x.launch,'launch'),el('div','','load'))}btn(v,'View details →',()=>pop(x));s.append(v);return s}));
+for(const [k,name] of ['goals','work','school','gallery'].map(k=>[k,d.text[k+'head']])){const s=$(k);s.hidden=!d[k].some(x=>!x.off)&&k!='gallery';s.replaceChildren(el('h2',name),...d[k].filter(x=>!x.off).sort(byDate).map((x,i)=>{const b=block(x);if(k=='gallery')b.prepend(el('span',String(i+1).padStart(2,'0'),'label'));b.style.width='100%';return b}));if(!d[k].length)s.append(el('p','Photos coming soon.','muted'))}
 document.querySelectorAll('.fade').forEach(e=>o.observe(e))}
-function pop(x){const p=$('popbody');p.replaceChildren(el('h3',x.title),el('p',x.desc));if(x.more)p.append(el('p',x.more));if(x.photos?.length)p.append(photos(x.photos));
+function pop(x){const p=$('popbody');p.replaceChildren(el('h3',x.title),el('p',x.hide?'':x.desc));if(x.more)p.append(el('p',x.more));if(x.photos?.length)p.append(photos(x.photos));
 if('ios' in x||'android' in x)for(const [k,name] of [['ios','iOS'],['android','Android']]){if(/^https?:\/\//.test(x[k]||'')){const a=el('a','Download for '+name,'btn');a.href=x[k];a.target='_blank';a.rel='noopener';p.append(a)}else p.append(el('p',name+' app: coming soon','muted'))}
 $('pop').showModal()}
 function byDate(a,b){const key=x=>{const y=(String(x.year||'').match(/\d{4}/g)||[]).map(Number),now=/present|current/i.test(x.year||'');return[now?9999:Math.max(0,...y),y[0]||0]},p=key(a),q=key(b);return q[0]-p[0]||q[1]-p[1]}
@@ -88,23 +118,76 @@ async function shrink(file){const b=await createImageBitmap(file),r=Math.min(1,9
 function field(p,obj,k,label){const e=el(['desc','bio','intro','more'].includes(k)?'textarea':'input');e.value=obj[k]||'';e.oninput=()=>obj[k]=e.value;const l=el('label',label);l.append(e);p.append(l)}
 function btn(p,x,fn){const b=el('button',x,'btn');b.type='button';b.onclick=fn;p.append(b)}
 function edit(){const p=$('fields');p.replaceChildren();
-field(p,w.text,'slogan','Slogan');field(p,w.text,'intro','Introduction');field(p,w.text,'bio','About me');
-for(const k of ['projects','work','school','gallery']){p.append(el('h3',k));
+field(p,w.text,'slogan','Slogan');field(p,w.text,'intro','Introduction');field(p,w.text,'bio','About me');field(p,w.text,'contacttitle','Contact heading');field(p,w.text,'contactnote','Contact text');field(p,w,'instagram','Instagram link');
+for(const [k,l] of [['abouthead','About heading'],['goalshead','Goals heading'],['workhead','Work heading'],['schoolhead','School heading'],['galleryhead','Gallery heading']])field(p,w.text,k,l);
+for(const k of ['goals','projects','work','school','gallery']){p.append(el('h3',k));
 w[k].forEach((x,i)=>{const c=el('details');c.open=x===last;c.append(el('summary',(i+1)+'. '+(x.title||'New item')+' (tap to edit)'));field(c,x,'title','Title');field(c,x,'desc','Description');
-if(k=='projects'){field(c,x,'more','Extra pop-up text');field(c,x,'ios','iOS download link');field(c,x,'android','Android download link')}else field(c,x,'year','Year');
+const on=el('input');on.type='checkbox';on.checked=!x.off;on.style.width='auto';on.onchange=()=>x.off=!on.checked;const ol=el('label');ol.append(on,' Show this item on website');if(k!='projects')c.append(ol);
+const sh=el('input');sh.type='checkbox';sh.checked=!x.hide;sh.style.width='auto';sh.onchange=()=>x.hide=!sh.checked;const sl=el('label');sl.append(sh,' Show description on website');c.append(sl);
+if(k=='projects'){field(c,x,'launch','Launch text (empty hides the loading bar)');field(c,x,'more','Extra pop-up text');field(c,x,'ios','iOS download link');field(c,x,'android','Android download link')}else field(c,x,'year','Year');
 const u=el('input');u.type='file';u.accept='image/*';u.multiple=true;u.onchange=async()=>{last=x;x.photos=(x.photos||[]).concat(await Promise.all([...u.files].map(shrink)));edit()};
 const l=el('label','Add photos ('+(x.photos?.length||0)+' added)');l.append(u);c.append(l);
 if(x.photos?.length)btn(c,'Remove photos',()=>{x.photos=[];edit()});
 btn(c,'Delete',()=>{w[k].splice(i,1);edit()});p.append(c)});
 btn(p,'+ Add to '+k,()=>{last={title:'',desc:''};w[k].push(last);edit()})}}
 $('copy').onclick=()=>{clearTimeout(t);t=setTimeout(()=>n=0,2000);if(++n<10)return;n=0;$('lf').reset();$('err').textContent='';$('login').showModal()};
-$('lf').onsubmit=e=>{e.preventDefault();if($('u').value.trim().toLowerCase()!='reeyan'||$('pw').value!='reeyan'){$('err').textContent='Wrong username or password.';return}$('lf').reset();$('login').close();w=structuredClone(d);edit();$('ed').showModal()};
+$('lf').onsubmit=async e=>{e.preventDefault();if(!db){if($('u').value.trim().toLowerCase()!='reeyan'||$('pw').value!='reeyan'){$('err').textContent='Wrong username or password.';return}}
+else{
+$('err').textContent='Checking…';
+try{await firebase.auth().signInWithEmailAndPassword($('u').value.trim(),$('pw').value)}catch{$('err').textContent='Login failed. Check email, password and internet.';return}}
+$('lf').reset();$('err').textContent='';$('login').close();$('msg').textContent='';w=structuredClone(d);edit();$('ed').showModal()};
 $('x').onclick=()=>$('login').close();$('close').onclick=()=>$('ed').close();
-$('save').onclick=()=>{d=w;$('ed').close();$('fields').replaceChildren();draw();$('data').textContent=JSON.stringify(d).replace(/</g,'\\u003c');
+// Paste your Firebase web config here
+const firebaseConfig={apiKey:'PASTE_API_KEY',authDomain:'PASTE_AUTH_DOMAIN',projectId:'PASTE_PROJECT_ID',appId:'PASTE_APP_ID'};
+const LISTS=['goals','projects','work','school','gallery'],store={};
+let db,remote,have=false;
+function show(){if(!remote)return;const c=JSON.parse(remote);for(const k of LISTS)for(const x of c[k])if(x.photos)x.photos=x.photos.map(p=>p.startsWith('p:')?store[p.slice(2)]:p).filter(Boolean);d=c;draw()}
+if(!window.firebase||firebaseConfig.apiKey.startsWith('PASTE')){$('u').type='text';$('u').parentNode.firstChild.textContent='Username';$('save').textContent='Save and download'}
+if(window.firebase&&!firebaseConfig.apiKey.startsWith('PASTE')){
+firebase.initializeApp(firebaseConfig);db=firebase.firestore();
+const fail=()=>console.warn('Live content could not be loaded');
+db.collection('photos').onSnapshot(q=>{for(const k in store)delete store[k];q.forEach(p=>store[p.id]=p.data().src);have=true;show()},fail);
+db.doc('site/main').onSnapshot(p=>{if(p.exists){remote=p.data().json;if(have)show()}},fail)}
+async function publish(){const c=structuredClone(w),used=new Set();
+for(const k of LISTS)for(const x of c[k]){if(!x.photos)continue;const refs=[];
+for(const src of x.photos){let id=Object.keys(store).find(i=>store[i]===src);
+if(!id){if(src.length>900000)throw new Error('A photo is too large.');const doc=db.collection('photos').doc();await doc.set({src});id=doc.id;store[id]=src}
+used.add(id);refs.push('p:'+id)}x.photos=refs}
+const json=JSON.stringify(c);await db.doc('site/main').set({json});remote=json;
+for(const id in store)if(!used.has(id))await db.collection('photos').doc(id).delete().catch(()=>{});
+show()}
+$('save').onclick=async()=>{const m=$('msg');if(!db){d=w;$('ed').close();$('fields').replaceChildren();draw();$('data').textContent=JSON.stringify(d).replace(/</g,'\\u003c');
 const page=document.documentElement.cloneNode(true);page.querySelectorAll('.show').forEach(e=>e.classList.remove('show'));
-const a=el('a');a.href=URL.createObjectURL(new Blob(['<!doctype html>\n'+page.outerHTML],{type:'text/html'}));a.download='index.html';a.click()};
+const a=el('a');a.href=URL.createObjectURL(new Blob(['<!doctype html>\n'+page.outerHTML],{type:'text/html'}));a.download='index.html';a.click();return}
+$('save').disabled=true;m.textContent='Publishing… keep this page open.';
+try{await publish();$('ed').close();$('fields').replaceChildren()}
+catch(e){m.textContent='Not published: '+e.message}
+$('save').disabled=false};
 draw();
+$('mf').onsubmit=async e=>{e.preventDefault();const f=$('mf'),m=$('ms'),b=f.querySelector('button');b.disabled=true;m.textContent='Sending…';
+try{const r=await fetch('https://formsubmit.co/ajax/reeyanshahofficial@gmail.com',{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)}),j=await r.json();
+if(!r.ok||String(j.success)!='true')throw 0;f.reset();m.textContent='Thank you. Your message has been sent.'}
+catch{m.textContent='Not sent. Please email reeyanshahofficial@gmail.com.'}
+b.disabled=false};
 </script>
 
 
+<canvas id="sky" aria-hidden="true"></canvas>
+<script id="skyjs">
+(()=>{const c=document.getElementById('sky'),g=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const stars=Array.from({length:170},()=>({x:Math.random(),y:Math.random(),z:Math.random()*.9+.1,p:Math.random()*6}));let shot,tx=0,ty=0,mx=0,my=0,boost=0,warp=0,base=null;
+const clamp=v=>Math.max(-1,Math.min(1,v));
+const tilt=e=>{if(e.gamma==null)return;base??={g:e.gamma,b:e.beta};tx=clamp((e.gamma-base.g)/25);ty=clamp((e.beta-base.b)/25)};
+const shake=e=>{const a=e.acceleration;if(a&&Math.hypot(a.x||0,a.y||0,a.z||0)>9)boost=1};
+if(!still){addEventListener('deviceorientation',tilt);addEventListener('devicemotion',shake);
+addEventListener('pointermove',e=>{tx=e.clientX/innerWidth*2-1;ty=e.clientY/innerHeight*2-1});
+addEventListener('click',()=>{for(const E of [window.DeviceOrientationEvent,window.DeviceMotionEvent])E?.requestPermission?.().catch(()=>{})},{once:true})}
+function frame(t){const W=c.width=innerWidth,H=c.height=innerHeight;
+const n=g.createRadialGradient(W*.8,H*.2,0,W*.8,H*.2,Math.max(W,H)*.7);n.addColorStop(0,'#2a1a5e88');n.addColorStop(1,'#0000');g.fillStyle=n;g.fillRect(0,0,W,H);
+g.fillStyle='#fff';mx+=(tx-mx)*.06;my+=(ty-my)*.06;boost*=.96;warp+=boost*12;for(const s of stars){g.globalAlpha=still?s.z:s.z*(.7+.3*Math.sin(t/600+s.p));g.beginPath();g.arc(((s.x*W+mx*s.z*s.z*90+(s.x-.5)*boost*s.z*220)%W+W)%W,((s.y*H+(still?0:(t*.012+warp)*s.z)+my*s.z*s.z*90)%H+H)%H,s.z*s.z*2.4+.3,0,7);g.fill()}
+g.globalAlpha=1;if(!still){if(!shot&&Math.random()<.006)shot={x:Math.random()*W,y:Math.random()*H*.5,a:1};
+if(shot){g.strokeStyle=`rgba(255,255,255,${shot.a})`;g.beginPath();g.moveTo(shot.x,shot.y);g.lineTo(shot.x-70,shot.y-35);g.stroke();shot.x+=9;shot.y+=4.5;shot.a-=.02;if(shot.a<=0)shot=null}
+requestAnimationFrame(frame)}}
+requestAnimationFrame(frame)})();
+</script>
 </body></html>
